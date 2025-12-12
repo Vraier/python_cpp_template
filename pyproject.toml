@@ -1,0 +1,21 @@
+[project]
+name = "python_cpp_template"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.26",
+]
+
+[build-system]
+requires = ["scikit-build-core>=0.10", "nanobind>=2.0"]
+build-backend = "scikit_build_core.build"
+
+[tool.scikit-build]
+cmake.version = ">=3.20"
+ninja.version = ">=1.10"
+build-dir = "build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+]
