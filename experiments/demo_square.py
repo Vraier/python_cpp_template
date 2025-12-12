@@ -19,5 +19,19 @@ def main():
     end = time.time()
     print(f"Time: {end - start:.4f} seconds")
 
+    print("\nRunning with NumPy")
+    start = time.time()
+    res_np = data ** 2
+    end = time.time()
+    print(f"Time: {end - start:.4f} seconds")
+
+    print("\nRunning in Python")
+    start = time.time()
+    res_py = []
+    for x in data:
+        res_py.append(x * x)
+    end = time.time()
+    print(f"Time: {end - start:.4f} seconds")
+
 if __name__ == "__main__":
     main()
